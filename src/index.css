@@ -1,0 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { font-family: 'DM Sans', sans-serif; color: #29231f; background: #f7f6f4; font-synthesis: none; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-width: 320px; overflow-x: clip; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+::selection { background: #ddc3a8; color: #251c18; }
+* { scrollbar-width: thin; scrollbar-color: #d6c9bd transparent; }
+@keyframes rise { from { opacity: 0; transform: translateY(7px); } to { opacity: 1; transform: translateY(0); } }
+.animate-rise { animation: rise .25s ease-out both; }
